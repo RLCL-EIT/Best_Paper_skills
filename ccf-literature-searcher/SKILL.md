@@ -1,6 +1,6 @@
 ---
 name: ccf-literature-searcher
-description: "Search and screen literature, related work, datasets, benchmarks, citation evidence, and research opportunity maps for CCF workflows. Use for literature search, related work, prior art, benchmark search, direction scouting, 文献检索, 相关工作, benchmark搜索, 方向调研. Do not audit only already-cited references or write the manuscript as the main task."
+description: "Search and screen literature, related work, datasets, benchmarks, citation evidence, and research opportunity maps for CCF/top-field workflows. Use for literature search, related work, prior art, benchmark search, robotics journals/conferences, direction scouting, 文献检索, 相关工作, benchmark搜索, 方向调研. Do not audit only already-cited references or write the manuscript as the main task."
 metadata:
   ccf_skill_controls:
     handoff_question_mode: partial

@@ -6,7 +6,7 @@ Use this file whenever drafting, expanding, compressing, or submission-preparing
 
 A venue-aware paper draft should target the venue's usable main-body budget, not merely compile. A short idea is not permission to produce a short paper when the user asked for a submission manuscript. Expand with evidence-bound content, `TBD` placeholders, and concrete experiment/analysis scaffolds rather than inventing results.
 
-**Critical: "page limit" in most AI conferences (ICLR, NeurIPS, ICML, CVPR) means main text only. References, appendix, acknowledgements, and standalone limitations sections are EXCLUDED from the count.** Your main text should fill the full budget. Do not leave1-2 pages of unused budget "to be safe"---reviewers will notice an underfilled paper.
+**Critical: "page limit" in most AI conferences (ICLR, NeurIPS, ICML, CVPR) means main text only. References, appendix, acknowledgements, and standalone limitations sections are EXCLUDED from the count.** Your main text should fill the full budget. Do not leave 1-2 pages of unused budget "to be safe"---reviewers will notice an underfilled paper.
 
 ## Budget Setup
 
@@ -59,6 +59,21 @@ Adjust by venue family:
 - Theory papers need theorem statements, proof ideas, and technical overview in the main text.
 - HCI papers need research questions, participants, procedure, measures, ethics, and analysis method.
 - Database/mining papers need problem formalization, algorithm details, complexity, datasets, baselines, and scalability analysis.
+- Robotics conference papers need compact but concrete platform, method, and experiment details; use `references/robotics-writing-patterns.md` to decide what must stay in the main text.
+- Robotics journal papers should not follow the AI-conference share table blindly. They usually need more related work, system/method detail, experiment protocol, robustness/failure analysis, and prior-conference-version positioning.
+
+## Robotics Budget Guidance
+
+When the current official page limit is unknown, use these as draft-shape assumptions and mark the policy `policy-stale`:
+
+| Target | Draft shape |
+| --- | --- |
+| ICRA / IROS | Short conference paper; prioritize introduction, method, experiment setup, main results, ablation/failure notes, and video/supplementary pointers. |
+| CoRL / RSS | Concise conference paper; prioritize robot-learning or robotics insight, strong baselines, ablations, and clear limitation boundaries. |
+| RA-L | Concise journal letter; write tightly, with focused contribution and self-contained experimental evidence. |
+| T-RO / TMech / T-RL / IJRR | Archival journal paper; expand mechanism, implementation, broad validation, robustness, safety/failure analysis, and relation to conference versions. |
+
+For robotics journals, "underfilled" is not only page count. A draft is underfilled if it lacks platform detail, operating envelope, robustness/failure analysis, or an explicit relation to prior conference work when relevant.
 
 ## Expansion Before Compression
 

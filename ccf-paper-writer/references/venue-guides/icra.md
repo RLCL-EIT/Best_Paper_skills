@@ -6,7 +6,7 @@
 | --- | --- |
 | Venue slug | `icra` |
 | Venue family | Robotics |
-| CCF tier | CCF-B |
+| CCF tier | CCF-B / Robotics top target |
 | Template path | `ccf-latex-templates/ICRA/IEEEtran.cls` |
 | Official URL | https://www.ieee-icra.org |
 | Last verified | Legacy migration on 2026-06-06; official policy must be rechecked before submission. |
@@ -23,7 +23,7 @@
 
 # ICRA 2026 Conference Writing Skill
 
-**CCF-B | Robotics | Publisher: IEEE**
+**CCF-B / Robotics top target | Robotics | Publisher: IEEE**
 **Conference:** https://www.ieee-icra.org
 **Template:** `ICRA/IEEEtran.cls`
 
@@ -125,6 +125,13 @@ ICRA papers typically follow a robotics research structure:
 8. References
 
 ICRA values papers with **physical experiments** or **substantial simulation results** demonstrating the approach.
+
+## Robotics Top-Target Positioning
+
+- Treat ICRA as one of the main robotics conference targets alongside IROS, CoRL, and RSS.
+- Make the embodied contribution explicit: robot task, platform, sensing, actuation, control, autonomy, and deployment assumptions.
+- Avoid presenting a generic AI/ML method as an ICRA paper unless the robotics constraints and physical evidence are central.
+- Use RA-L, T-RO, TMech, T-RL, and IJRR as journal-positioning references when planning an extended version.
 
 ## Figures and Tables
 

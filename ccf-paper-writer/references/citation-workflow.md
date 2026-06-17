@@ -8,38 +8,38 @@ Use this file for every paper draft that requires references. The goal is to pro
 
 ## The Problem With Sparse Citations
 
-A CCF-A submission with fewer than25–40 references (for AI/ML/CV/NLP papers) signals shallow literature engagement. The introduction and related work alone should carry15–25 citations. The method and experiments add another10–20. An under-cited paper reads as naive or uninformed.
+A CCF-A submission with fewer than 25-40 references (for AI/ML/CV/NLP papers) signals shallow literature engagement. The introduction and related work alone should carry 15-25 citations. The method and experiments add another 10-20. An under-cited paper reads as naive or uninformed.
 
 ## Citation Density Rules
 
 | Section | Minimum citations | Typical range | What to cite |
 | --- | --- | --- | --- |
-| Abstract |0 |0 | Rarely needed; cite only a defining prior work if essential |
-| Introduction |8 |12—20 | Field-defining works, recent progress, closest competitors, tools/datasets used |
-| Related Work |15 |20—35 | Every discussed topic group gets3—8 citations |
-| Method |3 |5—12 | Prior modules you build on, borrowed components, theoretical foundations |
-| Experiments |3 |5—10 | Baselines, datasets, metrics, prior results you compare against |
-| Conclusion |0 |0—2 | Only when naming a specific future direction tied to existing work |
+| Abstract | 0 | 0 | Rarely needed; cite only a defining prior work if essential |
+| Introduction | 8 | 12-20 | Field-defining works, recent progress, closest competitors, tools/datasets used |
+| Related Work | 15 | 20-35 | Every discussed topic group gets 3-8 citations |
+| Method | 3 | 5-12 | Prior modules you build on, borrowed components, theoretical foundations |
+| Experiments | 3 | 5-10 | Baselines, datasets, metrics, prior results you compare against |
+| Conclusion | 0 | 0-2 | Only when naming a specific future direction tied to existing work |
 
-If the total reference count is below25 for an AI/ML/CV/NLP paper, the draft is under-cited. Expand the related-work discussion and method background until the count is plausible.
+If the total reference count is below 25 for an AI/ML/CV/NLP paper, the draft is under-cited. Expand the related-work discussion and method background until the count is plausible.
 
 ## Workflow
 
-### Step1: Identify Citation Slots
+### Step 1: Identify Citation Slots
 
 Before drafting each section, scan for where citations are needed:
 
-- **Introduction paragraph1 (task/momentum):**2—4 citations to field-defining or recent high-impact works.
-- **Introduction paragraph2 (prior-work ladder):**3—6 citations to successive prior approaches.
-- **Introduction paragraph3 (remaining gap):**1—2 citations to works that most closely approach the gap.
-- **Introduction paragraph4 (method preview):**0—1 citation if building on a known architecture.
-- **Related Work each topic group:**3—8 citations per group.
-- **Method each borrowed component:**1 citation to the original source.
-- **Experiments each baseline/dataset/metric:**1 citation.
+- **Introduction paragraph 1 (task/momentum):** 2-4 citations to field-defining or recent high-impact works.
+- **Introduction paragraph 2 (prior-work ladder):** 3-6 citations to successive prior approaches.
+- **Introduction paragraph 3 (remaining gap):** 1-2 citations to works that most closely approach the gap.
+- **Introduction paragraph 4 (method preview):** 0-1 citation if building on a known architecture.
+- **Related Work each topic group:** 3-8 citations per group.
+- **Method each borrowed component:** 1 citation to the original source.
+- **Experiments each baseline/dataset/metric:** 1 citation.
 
 Mark each slot with a placeholder: `[CITE: topic/need]`. Collect all placeholders before searching.
 
-### Step2: Search For Literature
+### Step 2: Search For Literature
 
 For each citation slot, determine the search strategy:
 
@@ -94,7 +94,7 @@ This is the most important step. Citations must read as part of the narrative, n
 2. Use the method/dataset name as the subject when citing a well-known work: "BERT [8] introduced masked language modeling..."
 3. When citing multiple works, group them by what they share: "contrastive objectives [9,10,11]" or "diffusion-based approaches [12,13]."
 4. Do not repeat the same citation in consecutive sentences. Group related statements and cite once at the end.
-5. In related work, each paragraph should cite3—8 distinct works.
+5. In related work, each paragraph should cite 3-8 distinct works.
 6. Never use "et al." in the running text as a noun. Write "prior work on neural translation [17,18,19]" not "Gehring et al. [17]."
 
 ### Step5: Verify Citations

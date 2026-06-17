@@ -19,7 +19,7 @@ Show steps 1-2 only when the user requested a plan, outline, diagnosis, or expla
 
 ## Section-Length Guidance (ICLR/NeurIPS/ICML, ~9-page main text)
 
-These are real-world ranges based on analysis of published CCF-A papers. Use as guidelines, not strict rules — a section may be1 page longer or shorter depending on the paper type.
+These are real-world ranges based on analysis of published CCF-A papers. Use as guidelines, not strict rules — a section may be 1 page longer or shorter depending on the paper type.
 
 | Section | Typical Range | Notes |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ Recommended structure:
 
 Citation rules:
 
-- Each topic group must cite3-8 distinct works. A group with fewer than3 citations is a placeholder, not a completed discussion.
+- Each topic group must cite 3-8 distinct works. A group with fewer than 3 citations is a placeholder, not a completed discussion.
 - The entire Related Work section should carry20-35 citations for a typical CCF-A paper. Count before calling it done.
 - Every factual claim about a research thread must be supported by specific citations, not vague references to "prior work."
 - Do not cite a paper simply because it is famous in the field. Every cited paper must be relevant to the specific point being made.
@@ -105,7 +105,7 @@ Checks:
 - If closest work is unknown or fast-moving, use `ccf-literature-searcher` through the CCFA handoff mode rather than inventing citations.
 - Is the distinction technical, not marketing language?
 - Does Related Work prepare the reader for the Method?
-- Are citations complete for all background claims? Every topic group should cite3+ works; if any group has fewer, expand or merge groups.
+- Are citations complete for all background claims? Every topic group should cite 3+ works; if any group has fewer, expand or merge groups.
 
 ## Method
 

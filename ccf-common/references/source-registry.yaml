@@ -178,6 +178,87 @@ sources:
     verified_at: null
     stale_after_days: 180
     notes: Use for IEEE LaTeX/template and authoring-tool checks; verify target publication rules separately.
+  - id: ieee-ras-ra-l
+    title: IEEE Robotics And Automation Letters
+    url: https://www.ieee-ras.org/publications/ra-l
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robotics journal target; verify current author instructions, page limits, multimedia rules, and conference-presentation options before submission.
+  - id: ieee-ras-t-ro
+    title: IEEE Transactions On Robotics
+    url: https://www.ieee-ras.org/publications/t-ro/
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robotics journal target; verify current author instructions, manuscript categories, page policy, and supplementary-material rules.
+  - id: ieee-asme-tmech
+    title: IEEE/ASME Transactions On Mechatronics
+    url: https://www.ieee-asme-mechatronics.org
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Mechatronics journal target; verify current author instructions and article types before submission.
+  - id: ieee-ras-t-rl
+    title: IEEE Transactions On Robot Learning
+    url: https://www.ieee-ras.org/publications/t-rl/
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: 2026-06-17
+    stale_after_days: 90
+    notes: Robotics journal target added after confirming T-RL expands to IEEE Transactions on Robot Learning; verify current author instructions and conference-presentation rules before submission.
+  - id: sage-ijrr
+    title: The International Journal Of Robotics Research
+    url: https://journals.sagepub.com/home/ijr
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robotics journal target; verify current Sage/IJRR author instructions and article template before submission.
+  - id: ieee-icra
+    title: IEEE International Conference On Robotics And Automation
+    url: https://www.ieee-icra.org
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robotics conference target; verify current CFP, template, page limit, anonymity, video, and supplementary rules.
+  - id: ieee-iros
+    title: IEEE/RSJ International Conference On Intelligent Robots And Systems
+    url: https://www.ieee-iros.org
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robotics conference target; verify current CFP, template, page limit, anonymity, video, and supplementary rules.
+  - id: corl
+    title: Conference On Robot Learning
+    url: https://www.corl.org
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robot-learning conference target; verify current CFP, OpenReview settings, template, page limit, and supplementary rules.
+  - id: rss
+    title: Robotics Science And Systems
+    url: https://roboticsconference.org
+    source_type: venue_policy
+    used_by: [ccf-paper-writer, ccf-submission-checker, ccf-literature-searcher]
+    recorded_at: 2026-06-17
+    verified_at: null
+    stale_after_days: 90
+    notes: Robotics conference target; verify current CFP, template, page limit, anonymity, and supplementary rules.
   - id: cspaper-review
     title: CSPaper Review
     url: https://cspaper.org/op/20260212.0001v1

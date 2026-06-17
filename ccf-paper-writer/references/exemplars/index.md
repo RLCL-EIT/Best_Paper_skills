@@ -80,7 +80,9 @@ Use these cards when the target venue is outside the dominant AI/CV/NLP cluster.
 - Generative multimodal system: `iccv-2025-brickgpt.md`, `acmmm-2024-speaker-to-dubber.md`, `icml-2024-videopoet.md`, `neurips-2024-var.md`.
 - Data-efficient or cost-efficient evaluation: `acl-2025-minilongbench.md`, `aaai-2025-every-bit-helps.md`.
 - Hardware or system paper: `eccv-2024-minimalist-vision.md`, `vggt.md`.
-- Open-vocabulary robotics paper: `acmmm-2025-aff3dfunc.md`, `iccv-2025-brickgpt.md`.
+- Robotics system/mechatronics paper: `eccv-2024-minimalist-vision.md`, `acmmm-2025-aff3dfunc.md`; also load `references/robotics-writing-patterns.md`.
+- Robot-learning paper: `neurips-2025-1000-layer-ssl-rl.md`, `icml-2025-collabllm.md` when learning protocol or interaction matters; also load `references/robotics-writing-patterns.md`.
+- Open-vocabulary robotics paper: `acmmm-2025-aff3dfunc.md`, `iccv-2025-brickgpt.md`; also load `references/robotics-writing-patterns.md`.
 - Database system paper: `sigmod-2024-polardb-mp.md` plus one DB/IR/KDD source found through `ccf-literature-searcher`.
 - Network/system paper: `sigcomm-2024-l25gc-plus.md` plus a venue-specific baseline/evaluation source.
 - Security paper: `usenix-security-2024-inspectre-gadget.md` plus a threat-model or artifact-evaluation source.

@@ -8,7 +8,7 @@ Preferred primary sources:
 
 - Official proceedings or publisher pages: ACL Anthology, CVF Open Access, PMLR, ACM Digital Library, IEEE Xplore, USENIX, VLDB, OpenReview, AAAI/OJS, SIAM, Springer/LIPIcs when venue-appropriate.
 - Stable paper records: arXiv, DBLP, Semantic Scholar, OpenAlex, Crossref, DOI landing pages, project pages, benchmark leaderboards, and dataset pages.
-- Strong journals and transactions when the field is journal-centered: JMLR, TPAMI, TOG, TKDE, TDSC, TOSEM, TSE, TODS, CACM, IEEE/ACM Transactions, Nature/Science family only when relevant.
+- Strong journals and transactions when the field is journal-centered: JMLR, TPAMI, TOG, TKDE, TDSC, TOSEM, TSE, TODS, CACM, IEEE/ACM Transactions, Nature/Science family only when relevant. For robotics, prioritize RA-L/RAL, T-RO/TRO, TMech/T-Mech, T-RL/TRL, IJRR, ICRA, IROS, CoRL, RSS, and official IEEE RAS, Sage, PMLR, OpenReview, or proceedings pages.
 
 Discovery sources are allowed for finding candidates, but final claims should point to a stable paper page or proceedings page whenever possible.
 

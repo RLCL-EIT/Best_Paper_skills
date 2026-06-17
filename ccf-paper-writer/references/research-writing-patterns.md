@@ -137,9 +137,9 @@ Use backward reasoning before drafting:
 
 Then write forward:
 
-1. **Task/application/value** (cite2-4 field-defining works): Open with what the field can now do and why it matters. Do not use "Recently" or "In recent years" as the first words.
-2. **Prior methods and their progress** (cite3-6 works): Show the ladder of progress, not a flat list. Each sentence should name a capability gained, then cite the works that contributed it.
-3. **Remaining technical challenge with root reason** (cite1-2 closest works): Identify the gap and explain why it persists. The root reason must be technical, not just "nobody has tried this."
+1. **Task/application/value** (cite 2-4 field-defining works): Open with what the field can now do and why it matters. Do not use "Recently" or "In recent years" as the first words.
+2. **Prior methods and their progress** (cite 3-6 works): Show the ladder of progress, not a flat list. Each sentence should name a capability gained, then cite the works that contributed it.
+3. **Remaining technical challenge with root reason** (cite 1-2 closest works): Identify the gap and explain why it persists. The root reason must be technical, not just "nobody has tried this."
 4. **Insight and method preview** (0-1 citation if building on a known architecture): State the key observation that makes the solution possible. Preview the method in2-3 sentences.
 5. **Contributions and evidence preview:** Map each contribution to the experiment or analysis that validates it.
 

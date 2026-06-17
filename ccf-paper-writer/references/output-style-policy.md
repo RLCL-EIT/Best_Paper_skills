@@ -64,7 +64,7 @@ Every manuscript must follow these citation formatting rules:
 
 6. **No bold labels:** Do not use `\textbf{Concept:}` or `\textit{Label:}` as paragraph scaffolding. Write prose paragraphs with topic sentences and logical flow. The only exceptions are venue-mandated section headings or checklist items.
 
-7. **Citation density:** Check per-section minimums from `references/citation-workflow.md`. An AI/ML/CV/NLP paper with fewer than25 total references is under-cited. Count them before calling a draft complete.
+7. **Citation density:** Check per-section minimums from `references/citation-workflow.md`. An AI/ML/CV/NLP paper with fewer than 25 total references is under-cited. Count them before calling a draft complete.
 
 ## Flexible Suggestions
 

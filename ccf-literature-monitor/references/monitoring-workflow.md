@@ -2,7 +2,7 @@
 
 ## 1. Setup
 
-- Identify target categories (e.g., cs.CV, cs.CL, cs.LG, stat.ML), venues, labs, authors, repositories, datasets, benchmarks, or keyword clusters.
+- Identify target categories (e.g., cs.CV, cs.CL, cs.LG, cs.RO, stat.ML), venues, journals, labs, authors, repositories, datasets, benchmarks, or keyword clusters.
 - Determine time range: most recent period (last 7 days, 14 days, 30 days), or since a specific date.
 - If the user wants novelty check, read the current idea from `ccfa.yaml` when available. Err on the side of inclusion for potential overlap: if a new paper has a similar problem, insight, mechanism, dataset, or claim, report it with uncertainty rather than hiding it.
 - If the user's idea is private, transform it into public-safe query terms before searching.
@@ -10,7 +10,8 @@
 ## 2. Search Strategy
 
 - Use arXiv API, OpenReview, official venue/proceedings pages, Semantic Scholar, OpenAlex, DBLP, Crossref, and project pages according to the shared source registry.
-- Fetch recent papers in target categories or from the requested venues/labs.
+- Fetch recent papers in target categories or from the requested venues, journals, labs, or publisher feeds.
+- For robotics projects, prioritize RA-L/RAL, T-RO/TRO, TMech/T-Mech, T-RL/TRL, IJRR, ICRA, IROS, CoRL, RSS, arXiv cs.RO, IEEE RAS publication pages, PMLR/OpenReview pages, and official proceedings where available.
 - For each high-relevance candidate, read at least the title and abstract. Do not claim high overlap without checking the abstract and, when accessible, the introduction or method summary.
 - If the user has specific keywords, add them to the search or use them as filters after the broad search.
 - Deduplicate by normalized title and stable URL.

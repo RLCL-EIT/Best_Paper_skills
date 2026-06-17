@@ -94,6 +94,22 @@ Use this file to map a target venue to its broad CCF A family before choosing wr
 | ICML | International Conference on Machine Learning |
 | ICLR | International Conference on Learning Representations |
 
+## Robotics And Robot Learning
+
+These venues extend the original CCF-A conference routing with top robotics journals and robotics conferences. Some entries are not CCF-A conferences; use them as field-specific top targets and verify current author instructions before submission.
+
+| Venue | Full name |
+| --- | --- |
+| RA-L / RAL | IEEE Robotics and Automation Letters |
+| T-RO / TRO | IEEE Transactions on Robotics |
+| TMech / T-Mech | IEEE/ASME Transactions on Mechatronics |
+| T-RL / TRL | IEEE Transactions on Robot Learning |
+| IJRR | The International Journal of Robotics Research |
+| ICRA | IEEE International Conference on Robotics and Automation |
+| IROS | IEEE/RSJ International Conference on Intelligent Robots and Systems |
+| CoRL | Conference on Robot Learning |
+| RSS | Robotics: Science and Systems |
+
 ## HCI And Ubiquitous Computing
 
 | Venue | Full name |
@@ -115,4 +131,5 @@ Use this file to map a target venue to its broad CCF A family before choosing wr
 1. Map the target venue to a family above.
 2. Load `references/venue-adapters.md` for the family-specific writing priorities.
 3. Verify any venue-specific review form and submission page before final writing decisions.
-4. If the paper targets a special track, use the track call as a stronger source than this generic map.
+4. If the paper targets a journal, use the journal author instructions, scope, length policy, and conference-presentation transfer rules when available.
+5. If the paper targets a special track, use the track call as a stronger source than this generic map.

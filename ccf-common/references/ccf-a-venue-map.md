@@ -7,6 +7,7 @@ Use this compact map when a non-writing CCFA skill needs venue-family routing. I
 | Family | Venues |
 | --- | --- |
 | AI, ML, CV, NLP | AAAI, NeurIPS, ICML, ICLR, ACL, CVPR, ICCV |
+| Robotics And Robot Learning | RA-L/RAL, T-RO/TRO, TMech/T-Mech, T-RL/TRL, IJRR, ICRA, IROS, CoRL, RSS |
 | Data, Mining, Retrieval | SIGMOD, VLDB, ICDE, SIGKDD, SIGIR |
 | Systems, Architecture, Networks, Storage | SOSP, OSDI, NSDI, SIGCOMM, MobiCom, INFOCOM, FAST, ASPLOS, ISCA, MICRO, HPCA, SC, EuroSys, HPDC, PPoPP, ATC |
 | Security And Cryptography | CCS, S&P, USENIX Security, NDSS, CRYPTO, EUROCRYPT |
@@ -21,4 +22,5 @@ Use this compact map when a non-writing CCFA skill needs venue-family routing. I
 1. Map the venue to a family before selecting idea, literature-search, experiment-design, writing, compression, review, or explicitly requested rebuttal priorities.
 2. If the target track has a special call, treat that call as stronger than this generic map.
 3. Verify current-year official pages for rules, deadlines, page limits, anonymity, artifacts, ethics, and review forms.
-4. Keep detailed writing priorities in the owning skill. This map only prevents cross-skill dependency on `ccf-paper-writer`.
+4. For robotics targets, treat the listed journals and conferences as top-field targets even when they are not CCF-A conferences. Do not mislabel journal targets as CCF conference tiers.
+5. Keep detailed writing priorities in the owning skill. This map only prevents cross-skill dependency on `ccf-paper-writer`.

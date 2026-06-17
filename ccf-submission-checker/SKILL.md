@@ -1,6 +1,6 @@
 ---
 name: ccf-submission-checker
-description: "Check CCF conference submission readiness: venue LaTeX/template/page/anonymity/camera-ready rules, LaTeX/PDF build, metadata, fonts, supplementary files, artifact/reproducibility package, code/data/model release plan, licenses, seeds, and policy freshness. Use for submission check, venue format, NeurIPS/CVPR/ICML template/page limit, artifact package, 投稿检查, 会议格式. Do not polish manuscript content."
+description: "Check CCF/top-field conference or journal submission readiness: venue LaTeX/template/page/anonymity/camera-ready rules, LaTeX/PDF build, metadata, fonts, supplementary files, artifact/reproducibility package, code/data/model release plan, licenses, seeds, and policy freshness. Use for submission check, venue format, NeurIPS/CVPR/ICML/RA-L/TRO/IJRR template/page limit, artifact package, 投稿检查, 会议格式, 期刊格式. Do not polish manuscript content."
 metadata:
   ccf_skill_controls:
     handoff_question_mode: partial

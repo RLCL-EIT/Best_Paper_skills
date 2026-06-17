@@ -68,6 +68,20 @@ Review emphasis:
 - Penalize cherry-picked visuals, missing failure analysis, low-resolution or unreadable figures, and unclear relation to close CV work.
 - Reward inspectable evidence and concise claims tied to benchmarks and visual examples.
 
+## Robotics / Robot Learning
+
+Target venues include RA-L/RAL, T-RO/TRO, TMech/T-Mech, T-RL/TRL, IJRR, ICRA, IROS, CoRL, and RSS.
+
+Primary dimensions: robotics significance, technical soundness, embodied evidence, reproducibility, robustness, safety, and clarity of physical-system assumptions.
+
+Review emphasis:
+
+- Check whether the contribution advances a robotic capability, system, mechanism, control method, or robot-learning result beyond an algorithmic transplant.
+- Require platform, sensor, actuator, compute, control-loop, calibration, data, and environment details sufficient for audit.
+- Weight real-robot experiments heavily when claims involve deployment; simulation-only evidence must justify fidelity, transfer, and limitations.
+- Look for strong baselines, ablations, disturbance tests, cross-task or cross-environment generalization, and failure analysis.
+- For journal targets, require deeper mechanism explanation, broader validation, and clearer relation to any prior conference version.
+
 ## KDD / SIGMOD / VLDB / ICDE / SIGIR
 
 Primary dimensions: realistic problem setting, novelty, effectiveness, efficiency, scalability, system or algorithm detail, and user/data utility.

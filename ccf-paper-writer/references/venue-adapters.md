@@ -37,6 +37,27 @@ Common reviewer questions:
 - Does the method scale and generalize?
 - Are limitations and failure modes acknowledged?
 
+## Robotics And Robot Learning
+
+Target venues include RA-L/RAL, T-RO/TRO, TMech/T-Mech, T-RL/TRL, IJRR, ICRA, IROS, CoRL, and RSS.
+
+Writing emphasis:
+
+- State the robotics problem in terms of embodiment, task setting, physical constraints, and deployment context before introducing the method.
+- Tie novelty to a robotic capability, not only to an algorithmic module: autonomy, manipulation, locomotion, navigation, perception-action coupling, control, learning efficiency, safety, robustness, or hardware integration.
+- Make the evidence package venue-appropriate: real-robot experiments when claims involve physical deployment; high-fidelity simulation plus transfer evidence when hardware is impractical; ablations and stress tests for learning-heavy claims.
+- Report robot platform, sensors, actuators, compute, control frequency, training data, calibration, safety constraints, environment variation, failure modes, and statistical variance.
+- For journals, expand mechanism detail, implementation reproducibility, limitations, and cross-scenario analysis beyond the shorter conference version.
+- For robot learning targets, separate ML contribution from robotics contribution and show why the method survives physical-system constraints.
+
+Common reviewer questions:
+
+- Is the result a robotics contribution or an imported algorithm with a robotics demo?
+- Are experiments strong enough to support physical-world claims?
+- Are baselines current and implemented under comparable sensing, compute, and control assumptions?
+- Does the method generalize across robots, tasks, objects, environments, or disturbances?
+- Are safety, failure cases, and deployment boundaries explicit?
+
 ## Data, Mining, Retrieval
 
 Target venues include SIGMOD, VLDB, ICDE, SIGKDD, SIGIR.

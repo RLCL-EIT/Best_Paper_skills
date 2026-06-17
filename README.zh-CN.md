@@ -1,6 +1,6 @@
 ﻿<h1 align="center">CCFA Skills</h1>
 
-<p align="center"><strong>A skill family for shaping the research storyline of CCF-A papers.</strong></p>
+<p align="center"><strong>A skill family for shaping the research storyline of CCF-A and top-field papers.</strong></p>
 
 <p align="center">
   <strong>简体中文</strong> ·
@@ -27,7 +27,7 @@
 
 一篇高水平论文真正重要的，往往不是最后那份 PDF，而是贯穿其后的研究故事线。它从一个尚不稳定的 idea 开始，在文献中寻找位置，在实验中接受检验，在写作中被组织成可被审稿人理解的论证，又在评审和 rebuttal 中继续被修正。真正困难的地方，不只是写出某一段 introduction，而是让 idea、证据、实验、表达和回应始终指向同一个研究问题。
 
-CCFA Skills 正是从这个观察出发。它把 CCF-A 论文项目看作一条可以被维护、审计和反复推进的研究故事线，而不是一次性的文本生成任务。一个 idea 需要先被塑形，在真正需要取舍时再接受严格评审；一组实验需要服务于明确 claim，而不是孤立地填满表格；一篇论文的写作需要保留证据边界；一次 rebuttal 也不应只是临时答辩，而应成为下一轮修改和重投的可追踪记录。
+CCFA Skills 正是从这个观察出发。它把 CCF-A 论文项目，以及 RA-L/TRO/TMech/T-RL/IJRR/ICRA/IROS/CoRL/RSS 等机器人顶级目标，看作一条可以被维护、审计和反复推进的研究故事线，而不是一次性的文本生成任务。一个 idea 需要先被塑形，在真正需要取舍时再接受严格评审；一组实验需要服务于明确 claim，而不是孤立地填满表格；一篇论文的写作需要保留证据边界；一次 rebuttal 也不应只是临时答辩，而应成为下一轮修改和重投的可追踪记录。
 
 这个项目的核心 insight 是：论文质量来自连续决策的质量。写作、评审、审计、投稿检查和 rebuttal 不应该互相替代，而应该各自保持边界，并在同一个项目状态中交接。v0.5 因此将家族收敛为 15 个阶段角色，让每个阶段都有清楚的责任，让每个 artifact 都能找到归属，也让整套系统更像一个围绕研究故事线展开的协作框架，而不是松散的 prompt 集合。
 
@@ -46,7 +46,7 @@ CCFA Skills 正是从这个观察出发。它把 CCF-A 论文项目看作一条�
   -> 文献检索
   -> 实验设计
   -> 写作范例抽取（可选）
-  -> 会议感知写作
+  -> venue 感知写作
   -> 科学/写作评审
   -> 完整性审计
   -> 投稿包检查
@@ -67,14 +67,14 @@ CCFA Skills 正是从这个观察出发。它把 CCF-A 论文项目看作一条�
 | 流程编排 | `ccf-pipeline-orchestrator` | 用户要拆任务、排阶段、设 gate、决定下一步 owner。 | 阶段计划、gate、handoff、状态更新建议。 | 直接写作、审稿、检索、设计实验或 rebuttal。 |
 | Idea 优化 | `ccf-idea-optimizer` | 用户有粗 idea、模糊方向、想找方向或救方向。 | problem-gap-insight-method-evidence 文档、救援路线、最小可验证问题。 | 对多个 idea 排名打分。 |
 | Idea 评审 | `ccf-idea-reviewer` | 用户明确要求评分、排名、严格评审、判断创新性或取舍。 | 分数、风险、stage-aware 发展潜力、修改建议。 | 继续发散优化单个 idea。 |
-| 文献监控 | `ccf-literature-monitor` | 用户要追踪新论文、竞品、arXiv/OpenReview/会议动态，或问最近有没有类似 idea。 | 监控报告、overlap level、RELAX/RESEARCH/FOLLOW-UP 标记、跨 skill handoff。 | 系统性 related work 检索、引用审计或最终 idea 打分。 |
+| 文献监控 | `ccf-literature-monitor` | 用户要追踪新论文、竞品、arXiv/OpenReview/会议/期刊动态，或问最近有没有类似 idea。 | 监控报告、overlap level、RELAX/RESEARCH/FOLLOW-UP 标记、跨 skill handoff。 | 系统性 related work 检索、引用审计或最终 idea 打分。 |
 | 文献证据 | `ccf-literature-searcher` | 用户要查 related work、prior art、数据集、benchmark、open gap 或引用证据。 | 文献列表、筛选理由、相关工作结构、机会图、证据缺口。 | 只核验已经写进论文的引用，或把 related work 当成最终否决。 |
 | 实验设计 | `ccf-experiment-designer` | 用户要设计 baseline、metric、消融、鲁棒性实验或结果表。 | 实验协议、baseline 矩阵、结果表模板、真实结果图表。 | 编造结果或绘制文档架构图。 |
 | 写作范例 | `ccf-paper-to-exemplar` | 用户提供论文 PDF，希望抽取成可复用写作范例或个人 exemplar 库。 | exemplar card、写作 pattern、venue 标签、writer 可用索引。 | 直接写论文或进行审稿。 |
-| 论文写作 | `ccf-paper-writer` | 用户要写、润色、压缩、改写、从 idea 起草 LaTeX、按目标会议篇幅成稿、做 slides/poster/talk。 | 论文正文、保留格式的修改稿、压缩稿、篇幅预算、展示材料。 | 完整审稿、事实审计、投稿包检查或 rebuttal。 |
+| 论文写作 | `ccf-paper-writer` | 用户要写、润色、压缩、改写、从 idea 起草 LaTeX、按目标会议/期刊篇幅成稿、做 slides/poster/talk。 | 论文正文、保留格式的修改稿、压缩稿、篇幅预算、展示材料。 | 完整审稿、事实审计、投稿包检查或 rebuttal。 |
 | 论文评审 | `ccf-paper-reviewer` | 用户要科学审稿、写作评审、评分、AC/meta-review 或投稿风险诊断。 | 科学评审、写作评审、风险表、评分和修改优先级。 | 直接替换正文或写 rebuttal。 |
 | 完整性审计 | `ccf-integrity-auditor` | 用户要核验 claim、数字、图表、引用、BibTeX 和上下文支撑。 | claim-support 表、数字一致性报告、引用审计。 | broad literature search 或完整科学审稿。 |
-| 投稿检查 | `ccf-submission-checker` | 用户要查会议规则、页数、匿名、PDF metadata、artifact、camera-ready。 | 投稿包检查、LaTeX/PDF 构建结果、匿名和 artifact checklist。 | 润色正文内容。 |
+| 投稿检查 | `ccf-submission-checker` | 用户要查会议/期刊规则、页数、匿名、PDF metadata、artifact、camera-ready。 | 投稿包检查、LaTeX/PDF 构建结果、匿名和 artifact checklist。 | 润色正文内容。 |
 | 审稿回复 | `ccf-rebuttal-writer` | 用户要写 rebuttal、response letter、revision ledger 或重投计划。 | rebuttal 文案、逐条回应、revision ledger、resubmission plan。 | 普通论文写作。 |
 | 共享治理 | `ccf-common` | 维护路由、隐私/证据策略、source registry、artifact contract。 | 公共规则、路由表、source registry、校验策略。 | 普通研究任务。 |
 | 家族维护 | `ccf-skill-forger` | 维护 skill、命名、docs、SVG、校验、release。 | 更新后的技能文件、文档、图、验证结果和发布提交。 | 研究写作、审稿或实验设计。 |
@@ -138,7 +138,7 @@ CCFA 的 artifact 设计是为了避免 skill 互相覆盖。
 
 | Artifact | 主要 owner | 其他 skill 如何使用 |
 | --- | --- | --- |
-| `ccfa.yaml` | `ccf-project-scaffolder`, `ccf-pipeline-orchestrator` | 读取阶段、目标会议、产物状态和 gate。 |
+| `ccfa.yaml` | `ccf-project-scaffolder`, `ccf-pipeline-orchestrator` | 读取阶段、目标 venue、产物状态和 gate。 |
 | idea brief | `ccf-idea-optimizer` | reviewer 评分，writer 用于正文 story。 |
 | idea review | `ccf-idea-reviewer` | optimizer 和 experiment designer 用于修正方向。 |
 | literature notes | `ccf-literature-searcher` | writer 写 related work，auditor 检查引用支撑。 |
@@ -154,8 +154,8 @@ CCFA 的 artifact 设计是为了避免 skill 互相覆盖。
 ## 写作与评审输出原则
 
 - 写作、润色、压缩、presentation 任务应服从用户要求的输出格式。用户给 LaTeX 就保持 LaTeX，给 Markdown 就保持 Markdown。
-- 用户只有 idea 且要求从 0 写文章时，`ccf-paper-writer` 先读取目标会议 venue guide 和篇幅预算；如果没有目标会议或找不到 guide，回退 NeurIPS 模板。
-- 投稿式完整稿件不能只求可编译：应接近目标会议主文篇幅，短太多要扩写，超出篇幅再由 writer 的 compression 模式压缩，最后交给 `ccf-submission-checker` 检查页数。
+- 用户只有 idea 且要求从 0 写文章时，`ccf-paper-writer` 先读取目标会议/期刊 venue guide 和篇幅预算；如果没有目标 venue 或找不到 guide，回退 NeurIPS 模板。
+- 投稿式完整稿件不能只求可编译：应接近目标 venue 主文篇幅，短太多要扩写，超出篇幅再由 writer 的 compression 模式压缩，最后交给 `ccf-submission-checker` 检查页数。
 - 非 review 类 skill 应该灵活、信息密度高，产出具体 artifact，而不是空泛流程说明。
 - review、audit、submission gate 可以保持严格结构，因为它们的价值是可追踪的判断、风险和 pass/fail 检查。
 - 所有 skill 都不能编造实验结果、引用、官方规则或 reviewer 结论。缺证据时应标明 `TBD`、`needs evidence` 或交给对应 owner。
@@ -164,7 +164,7 @@ CCFA 的 artifact 设计是为了避免 skill 互相覆盖。
 
 ## Venue Guides
 
-会议 LaTeX/template 信息是 reference，不是 runtime skill：
+会议/期刊 LaTeX/template 信息是 reference，不是 runtime skill：
 
 ```text
 ccf-paper-writer/references/venue-guides/index.md
@@ -175,10 +175,10 @@ ccf-paper-writer/references/venue-guides/<venue>.md
 
 | 场景 | 使用 |
 | --- | --- |
-| 按 ICLR/NeurIPS/CVPR 等目标会议写正文 | `ccf-paper-writer` 先读 venue guide，再写正文。 |
+| 按 ICLR/NeurIPS/CVPR/RA-L/TRO/IJRR 等目标 venue 写正文 | `ccf-paper-writer` 先读 venue guide，再写正文。 |
 | 检查页数、匿名、PDF metadata、camera-ready、artifact | `ccf-submission-checker`。 |
-| 只问某会议 LaTeX/template/page limit | `ccf-submission-checker`，必要时读取 venue guide。 |
-| 找不到目标会议 guide | `ccf-paper-writer` 默认回退 NeurIPS 模板，并提示最终投稿前需重新核验。 |
+| 只问某会议/期刊 LaTeX/template/page limit | `ccf-submission-checker`，必要时读取 venue guide。 |
+| 找不到目标 venue guide | `ccf-paper-writer` 默认回退 NeurIPS 模板，并提示最终投稿前需重新核验。 |
 
 ## 安装
 

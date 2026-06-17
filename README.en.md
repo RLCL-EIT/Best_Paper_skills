@@ -1,6 +1,6 @@
 ﻿<h1 align="center">CCFA Skills</h1>
 
-<p align="center"><strong>A skill family for shaping the research storyline of CCF-A papers.</strong></p>
+<p align="center"><strong>A skill family for shaping the research storyline of CCF-A and top-field papers.</strong></p>
 
 <p align="center">
   <a href="README.md">简体中文</a> ·
@@ -27,7 +27,7 @@
 
 A strong paper is rarely defined by the final PDF alone. What matters is the research storyline behind it: an unstable idea finds its position through literature, earns credibility through experiments, becomes a legible argument through writing, and is refined again through review and rebuttal. The hard part is not only drafting one introduction paragraph. The hard part is keeping the idea, evidence, experiments, narrative, and response aligned around the same research question.
 
-CCFA Skills starts from that observation. It treats a CCF-A paper project as a research storyline that can be maintained, audited, and advanced over time, rather than as a one-shot text generation task. An idea should be shaped before it is defended. Experiments should serve explicit claims rather than merely fill tables. Writing should preserve evidence boundaries. A rebuttal should not be an improvised answer at the end of the process, but a traceable bridge to revision and resubmission.
+CCFA Skills starts from that observation. It treats a CCF-A paper project, and top-field robotics targets such as RA-L/RAL, T-RO/TRO, TMech/T-Mech, T-RL/TRL, IJRR, ICRA, IROS, CoRL, and RSS, as a research storyline that can be maintained, audited, and advanced over time, rather than as a one-shot text generation task. An idea should be shaped before it is defended. Experiments should serve explicit claims rather than merely fill tables. Writing should preserve evidence boundaries. A rebuttal should not be an improvised answer at the end of the process, but a traceable bridge to revision and resubmission.
 
 The central insight is that paper quality comes from the quality of continuous decisions. Writing, review, integrity audit, submission checking, and rebuttal should not replace one another; they should keep separate responsibilities and hand off through the same project state. The v0.5 line therefore organizes the family into 15 stage roles, so each stage has a clear responsibility, each artifact has a home, and the system behaves more like a collaboration framework around the research storyline than a loose prompt collection.
 
@@ -136,7 +136,7 @@ ccf-doc-diagram-designer
 
 - Writing, polishing, compression, and presentation tasks should follow the user's requested output format.
 - If the user provides LaTeX, preserve LaTeX; if the user provides Markdown, preserve Markdown.
-- From-scratch manuscript requests read the target venue guide and page budget first; if missing, use the NeurIPS fallback.
+- From-scratch manuscript requests read the target conference or journal venue guide and page budget first; if missing, use the NeurIPS fallback.
 - Submission-style full drafts should target the venue's main-body length. Underfilled drafts are expanded by `ccf-paper-writer`; overfilled drafts are compressed by `ccf-paper-writer`; final page compliance is checked by `ccf-submission-checker`.
 - Non-review skills should produce concrete, information-dense artifacts.
 - Review, audit, and submission-gate skills may remain more structured because their value is traceable diagnosis.
